@@ -1,6 +1,6 @@
 // The hero: real seabed from the IMAS bathymetry composite, drawn with plain WebGL2. Two
-// scenes take turns (or pick one with the Wide / Close-up switch): the Whitsunday
-// Islands at about 59 m per cell, and the channel through Hardy Reef at 10 m. Each turns slowly while its vertical exaggeration sweeps from 4x to
+// scenes take turns (or pick one with the Wide / Close-up switch): a wide island scene at
+// about 59 m per cell, and a reef channel at 10 m. Each turns slowly while its vertical exaggeration sweeps from 4x to
 // 80x and back, the camera eases in and out, the colours cross-fade between palettes and the
 // contour lines fade on and off. No libraries. Falls back to a still picture without WebGL2,
 // and holds still for people who ask their system for reduced motion.
@@ -9,8 +9,8 @@
 // each row delta-encoded (every value after the first is the change from the one before),
 // then gzipped.
 const SCENES = [
-  { url: 'data/wide-1024.i16d.gz', size: 1024, unitsPerMetre: 10, areaKm: 60.6, maxExag: 240, smooth: 1.0, coords: '20°09.0′S 149°00.0′E', place: 'Whitsunday Islands, QLD' },
-  { url: 'data/reef-1024.i16d.gz', size: 1024, unitsPerMetre: 100, areaKm: 9.85, maxExag: 24, smooth: 2.2, coords: '19°45.0′S 149°13.2′E', place: 'Hardy Reef channel at 10 m detail, Whitsundays' }
+  { url: 'data/wide-1024.i16d.gz', size: 1024, unitsPerMetre: 10, areaKm: 60.6, maxExag: 240, smooth: 1.0 },
+  { url: 'data/reef-1024.i16d.gz', size: 1024, unitsPerMetre: 100, areaKm: 9.85, maxExag: 24, smooth: 2.2 }
 ];
 const SCENE_SECONDS = 36;     // each scene's turn, with a short fade at each end
 const SCENE_FADE = 1.2;
@@ -28,8 +28,6 @@ const root = document.documentElement;
 const readoutExag = document.getElementById('hero-exag');
 const readoutPalette = document.getElementById('hero-palette');
 const readoutContours = document.getElementById('hero-contours');
-const readoutCoords = document.getElementById('hero-coords');
-const readoutPlace = document.getElementById('hero-place');
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 // For checking a moment of the loop: ?t=12 holds the animation at 12 s.
 const frozenAt = Number.parseFloat(new URLSearchParams(location.search).get('t'));
@@ -323,8 +321,6 @@ async function start() {
     show(readoutExag, 'exag', `${Math.round(exag)}×`);
     show(readoutPalette, 'palette', PALETTES[mix > 0.5 ? b : a].name);
     show(readoutContours, 'contours', contour > 0.3 ? `${scene.contourStep} m` : 'Off');
-    show(readoutCoords, 'coords', scene.coords);
-    show(readoutPlace, 'place', scene.place);
     if (shown.scene !== sceneIndex) {
       shown.scene = sceneIndex;
       sceneButtons.forEach((b) => b.setAttribute('aria-pressed', String(Number(b.dataset.scene) === sceneIndex)));

@@ -42,9 +42,8 @@ security headers.
 
 - **3D seabed data:** Flukes, E. (2026). *Multi-resolution bathymetry composite surface for
   Australian waters (EEZ)* [Data set]. Institute for Marine and Antarctic Studies.
-  https://doi.org/10.25959/Y9VF-V723. CC BY 4.0. Wide scene: the Whitsunday Islands,
-  148.71–149.29°E, 19.88–20.42°S, resampled to 1024 × 1024 (about 59 m per cell). Reef close-up:
-  the channel through Hardy Reef, 149.173–149.267°E, 19.706–19.794°S, 1024 × 1024 at 10 m. Not for navigation.
+  https://doi.org/10.25959/Y9VF-V723. CC BY 4.0. Wide scene resampled to 1024 × 1024 (about 59 m per cell); reef close-up
+  1024 × 1024 at 10 m. Not for navigation.
 - **Screenshots** are of the SeaBathy apps, and show map and data credits as the apps do. Screenshots that show
   satellite imagery (for example `img/bathypicker-app.webp` and the desktop 3D pictures) contain EOxCloudless by
   EOX IT Services GmbH (contains modified Copernicus Sentinel data 2024), licensed
