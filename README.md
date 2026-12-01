@@ -45,7 +45,10 @@ security headers.
   https://doi.org/10.25959/Y9VF-V723. CC BY 4.0. Wide scene: the Whitsunday Islands,
   148.71–149.29°E, 19.88–20.42°S, resampled to 1024 × 1024 (about 59 m per cell). Reef close-up:
   the channel through Hardy Reef, 149.173–149.267°E, 19.706–19.794°S, 1024 × 1024 at 10 m. Not for navigation.
-- **Screenshots** are of the SeaBathy apps, and show map and data credits as the apps do.
+- **Screenshots** are of the SeaBathy apps, and show map and data credits as the apps do. Screenshots that show
+  satellite imagery (for example `img/bathypicker-app.webp` and the desktop 3D pictures) contain EOxCloudless by
+  EOX IT Services GmbH (contains modified Copernicus Sentinel data 2024), licensed
+  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); those pictures are shared under that licence.
 - **AT5 Chart Maker pictures** (`img/at5-chart*.webp`) are real AT5 Chart Maker output (its own `preview` of
   the chart files), made from the same IMAS data at Hardy Reef.
 - **Code:** MIT licence, see [LICENSE](LICENSE).
