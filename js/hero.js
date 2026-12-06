@@ -1,7 +1,7 @@
 // The hero: real seabed from the IMAS bathymetry composite, drawn with plain WebGL2. Two
 // scenes take turns (or pick one with the Wide / Close-up switch): a wide island scene at
 // about 59 m per cell, and a reef channel at 10 m. Each turns slowly while its vertical exaggeration sweeps from 4x to
-// 80x and back, the camera eases in and out, the colours cross-fade between palettes and the
+// 100x (wide) or 24x (close-up) and back, the camera eases in and out, the colours cross-fade between palettes and the
 // contour lines fade on and off. No libraries. Falls back to a still picture without WebGL2,
 // and holds still for people who ask their system for reduced motion.
 
@@ -9,7 +9,7 @@
 // each row delta-encoded (every value after the first is the change from the one before),
 // then gzipped.
 const SCENES = [
-  { url: 'data/wide-1024.i16d.gz', size: 1024, unitsPerMetre: 10, areaKm: 60.6, maxExag: 240, smooth: 1.0 },
+  { url: 'data/wide-1024.i16d.gz', size: 1024, unitsPerMetre: 10, areaKm: 60.6, maxExag: 100, smooth: 1.0 },
   { url: 'data/reef-1024.i16d.gz', size: 1024, unitsPerMetre: 100, areaKm: 9.85, maxExag: 24, smooth: 2.2 }
 ];
 const SCENE_SECONDS = 36;     // each scene's turn, with a short fade at each end
@@ -258,7 +258,7 @@ async function start() {
     // Slow orbit, gentle bob of the camera.
     const azimuth = -0.6 + t * (Math.PI * 2 / 90) + dragOffset;
     const elevation = 0.5 + 0.12 * Math.sin(t * 0.21);
-    // Exaggeration sweeps 4x -> the scene's top (80x wide, 40x close up) -> 4x every 24 s,
+    // Exaggeration sweeps 4x -> the scene's top (100x wide, 24x close up; the apps go up to 100x) -> 4x every 24 s,
     // on a log scale so each step feels even.
     const sweep = (1 - Math.cos(t * (Math.PI * 2 / 24))) / 2;
     const exag = 4 * Math.pow(scene.maxExag / 4, sweep);

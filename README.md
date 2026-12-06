@@ -31,6 +31,10 @@ security headers.
 | `index.html` | The home page |
 | `guide.html` | The how-to guide (seabathy.com/guide): BathyPicker, the apps and AT5 Chart Maker step by step |
 | `privacy.html` | The privacy policy |
+| `terms.html` | The terms of use |
+| `404.html` | The not-found page |
+| `sitemap.xml`, `robots.txt` | For search engines (update a page's `lastmod` when the page changes) |
+| `f4e0056fc201d8fe5be6505c3bb891dc.txt` | IndexNow key file (public by design) |
 | `css/site.css` | All the styling |
 | `js/hero.js` | The 3D seabed (plain WebGL2) |
 | `js/site.js` | Fades sections in as you scroll |
@@ -44,10 +48,11 @@ security headers.
   Australian waters (EEZ)* [Data set]. Institute for Marine and Antarctic Studies.
   https://doi.org/10.25959/Y9VF-V723. CC BY 4.0. Wide scene resampled to 1024 × 1024 (about 59 m per cell); reef close-up
   1024 × 1024 at 10 m. Not for navigation.
-- **Screenshots** are of the SeaBathy apps, and show map and data credits as the apps do. Screenshots that show
-  satellite imagery (for example `img/bathypicker-app.webp` and the desktop 3D pictures) contain EOxCloudless by
+- **Screenshots** are of the SeaBathy apps, and show map and data credits as the apps do. The BathyPicker
+  screenshot (`img/bathypicker-app.webp`) shows satellite imagery: Sentinel-2 cloudless (now EOxCloudless) by
   EOX IT Services GmbH (contains modified Copernicus Sentinel data 2024), licensed
-  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); those pictures are shared under that licence.
+  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); that picture is shared under that licence.
+  The other screenshots show no satellite imagery.
 - **AT5 Chart Maker pictures** (`img/at5-chart*.webp`) are real AT5 Chart Maker output (its own `preview` of
   the chart files), made from the same IMAS data at Hardy Reef.
 - **Code:** MIT licence, see [LICENSE](LICENSE).
