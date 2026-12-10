@@ -55,7 +55,7 @@
     <li>Press <b>Build GeoTIFF</b>. A bay takes seconds, a whole coastline a few minutes.</li>
   </ol>
   <p>On a computer the file goes in <code>bathy_exports</code> in your user folder. On a phone it goes in <code>Download/BathyPicker</code>, and <b>Open</b> sends it straight to SeaBathy.</p>
-  <p><b>Outside Australia,</b> or with a survey of your own: any GeoTIFF of depths, or an MBTiles chart, works in every step below. Many countries publish free surveys (for example NOAA in the US, or your national hydrographic office). SeaBathy also downloads depths itself: <b>Get seabed depths</b> (on Android in Settings → Depths, in the web app under the layers), then draw the area. <b>High detail</b> works in Australian waters (the IMAS composite; on Android with AusSeabed and state multibeam surveys on top, built on the phone: what BathyPicker does, now inside SeaBathy), on US coasts, Hawaii and the US islands (NOAA, about 3&nbsp;m), on surveyed Canadian coasts (CHS), on New Zealand coasts surveyed by lidar (LINZ), on the reef shallows of the Pacific islands (a satellite estimate) and in European seas (EMODnet, about 115&nbsp;m). The app names the country and region and what you will get before it downloads. Anywhere else, <b>Standard</b> gives free worldwide depths (GMRT).</p>
+  <p><b>Outside Australia,</b> or with a survey of your own: any GeoTIFF of depths, or an MBTiles chart, works in every step below. Many countries publish free surveys (for example NOAA in the US, or your national hydrographic office). SeaBathy also downloads depths itself: <b>Get seabed depths</b> (on Android in Settings → Depths, on the PC in Settings → Map layers, in the web app under the layers), then draw the area. <b>High detail</b> works in Australian waters (the IMAS composite; on Android with AusSeabed and state multibeam surveys on top, built on the phone: what BathyPicker does, now inside SeaBathy), on US coasts, Hawaii and the US islands (NOAA, about 3&nbsp;m), on surveyed Canadian coasts (CHS), on New Zealand coasts surveyed by lidar (LINZ), on the reef shallows of the Pacific islands (a satellite estimate) and in European seas (EMODnet, about 115&nbsp;m). The app names the country and region and what you will get before it downloads. Anywhere else, <b>Standard</b> gives free worldwide depths (GMRT).</p>
 
   <h2 id="phone">2. On your phone</h2>
   <p><a href="https://github.com/SeaBathy/seabathy-android/releases/latest">SeaBathy for Android</a>, Android 8 or newer. Download the APK on the phone and open it. Android asks once to allow installs from your browser.</p>
@@ -89,10 +89,11 @@
   <h2 id="pc">3. On your PC</h2>
   <p><a href="https://github.com/SeaBathy/seabathy-desktop/releases/latest">SeaBathy Desktop</a> is the same app for Windows 10 and 11, as one portable exe with nothing to install. The first time, Windows may say it protected your PC: click <b>More info</b>, then <b>Run anyway</b>.</p>
   <ol>
-    <li>Drag the GeoTIFF or MBTiles onto the window.</li>
+    <li>Drag the GeoTIFF or MBTiles onto the window, or use <b>Settings → Get seabed depths</b> and draw a box.</li>
     <li><b>Colours</b> sets the palette and depth range; <b>3D view</b> opens it in 3D. Drag to turn, right-drag to pan, scroll to zoom. <code>F</code> fits it, <code>T</code> looks from the top.</li>
+    <li><b>Make a chart</b> on a depth layer draws a chart from it, with the lines, colours, soundings and safety depth you choose. <b>Structure</b> lists the holes, pinnacles and ledges it finds: check each on your sounder.</li>
     <li>Plan routes on the big screen, then <b>export GPX</b> and import it on the phone or plotter.</li>
-    <li>Marine park zones, reef names and boat ramps are switched on at the top of the side panel; buoys and beacons (beta) under Settings → Australia. Not for navigation.</li>
+    <li>Marine park zones, reef names and boat ramps are switched on in the side panel; wrecks, artificial reefs, shark gear and fishing closures under Settings → Australia, and buoys and beacons (beta) under Settings → Map display. Not for navigation.</li>
     <li><b>Settings → Backup and restore</b> saves your marks, routes and settings; a phone backup restored here adds its waypoints and routes.</li>
   </ol>
   <p>Offline maps you save on the PC are MBTiles files in <code>Documents\SeaBathy\OfflineDownloads</code>. Copy them to the phone and load them there too.</p>

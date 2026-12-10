@@ -46,7 +46,7 @@
 <main class="policy">
   <p class="eyebrow">Privacy policy</p>
   <h1>Your data stays yours.</h1>
-  <p>This policy covers the SeaBathy apps (SeaBathy for Android, SeaBathy Desktop, the SeaBathy web app at app.seabathy.com, BathyPicker and AT5 Chart Maker) and this website. Last updated 6 December 2026.</p>
+  <p>This policy covers the SeaBathy apps (SeaBathy for Android, SeaBathy Desktop, the SeaBathy web app at app.seabathy.com, BathyPicker and AT5 Chart Maker) and this website. Last updated 10 December 2026.</p>
 
   <div class="summary">
     <ul>
@@ -59,7 +59,7 @@
   </div>
 
   <h2>What stays on your device</h2>
-  <p>Your GPS position, the survey and chart files you open, waypoints, routes, tracks, anchor watches, tide places, saved maps and settings are kept on your phone or computer. The app doesn't upload them anywhere. The exception is the position that tides, sea conditions and alerts are fetched for. It is sent to the services that provide them: on Android that is, unless you change it, where the phone is, as described under Location below. If you turn on the daily backup, a backup file is saved to the folder you choose (which can be a cloud drive such as Google Drive or OneDrive: that service then holds it under its own terms). Photos you add to waypoints are kept in the app and in your backups. Uninstalling the app deletes them (files you opened from your own storage stay where they are).</p>
+  <p>Your GPS position, the survey and chart files you open, waypoints, routes, tracks, anchor watches, tide places, saved maps and settings are kept on your phone or computer. The app doesn't upload them anywhere. The exception is the position that tides, sea conditions and alerts are fetched for. It is sent to the services that provide them: on Android that is, unless you change it, where the phone is, as described under Location below. If you turn on the daily backup, a backup file is saved to the folder you choose (which can be a cloud drive such as Google Drive or OneDrive: that service then holds it under its own terms). Photos you add to waypoints are kept in the app and in your backups. Uninstalling the Android app deletes them (files you opened from your own storage stay where they are). SeaBathy Desktop has nothing to uninstall: it keeps them in <code>%APPDATA%\SeaBathy Desktop</code>, and the depths and maps you download in <code>Documents\SeaBathy</code>. Delete those folders to remove them.</p>
 
   <p>The web app keeps its depths, charts, waypoints and settings in your browser's own storage on the device. Removing it from the Home Screen, or clearing the browser's data for app.seabathy.com, deletes them.</p>
 
@@ -74,13 +74,18 @@
   <p>If you turn on the good-weather alert (it is off until you do), the app sends the position of each place you set for it to Open-Meteo every few hours, in the background, to check the forecast there. Until you add places, it checks your sea conditions spot instead: the boat's last GPS position, unless you set a fixed spot. Turn the alert off and it stops.</p>
   <p>When you make a waypoint from a gallery photo, the app reads where and when the photo was taken from the photo itself (Android asks you first). It may then send that position and date to Open-Meteo to look up the wind and sea at that hour. The photo itself is never sent anywhere.</p>
 
+  <p>SeaBathy Desktop doesn't use your position. Tides and sea conditions there are for the places you pick, and those places' positions are sent in the same way.</p>
+
   <p>The web app asks for your position through the browser, shows it on the chart and uses it on the device only. It can do so only while it is open on the screen.</p>
 
   <h2>What the apps send to other services</h2>
   <p>These are public services the apps use to fetch maps and data. Each request includes the map area or point concerned, and, like any internet request, your device's IP address. The apps identify themselves to these services by name ("SeaBathy" or "BathyPicker"). The web app runs in your browser, so its requests carry what any web page's do: the browser's name and the address app.seabathy.com. BathyPicker on a computer shows its map in your web browser, so the map's requests (the map library and the satellite pictures) carry the browser's name in the same way. They send no names, accounts, files, advertising IDs or device identifiers. AT5 Chart Maker works entirely offline and contacts nothing.</p>
   <table>
     <tr><th>Service</th><th>What for</th><th>What it receives</th></tr>
-    <tr><td>OpenFreeMap, Sentinel-2 cloudless (EOX), NASA GIBS, USGS, OpenSeaMap, OpenStreetMap, OpenTopoMap; Geoscience Australia (low and high tide coast) and Copernicus Marine (satellite-estimated depths) when you add those layers</td><td>Map tiles and satellite imagery; the coastline round downloaded sea conditions</td><td>Which map tiles to send (the area on screen, or round the sea conditions area)</td></tr>
+    <tr><td>OpenFreeMap, Sentinel-2 cloudless (EOX), NASA GIBS, USGS, OpenSeaMap, OpenStreetMap, OpenTopoMap; Geoscience Australia (low and high tide coast) and Copernicus Marine (satellite-estimated depths) when you add those layers</td><td>Map tiles and satellite imagery; the coastline round downloaded sea conditions</td><td>Which map tiles to send (the area on screen, an area you save offline, or round the sea conditions area)</td></tr>
+    <tr><td>Sentinel-2 cloudless (EOX)</td><td>BathyPicker's satellite picture of the box you drew, only when you ask for one</td><td>Which picture tiles to send (the box you drew)</td></tr>
+    <tr><td>Digital Earth Australia (Geoscience Australia) and ESA WorldCover, both stored with Amazon Web Services</td><td>BathyPicker on a computer: telling land from sea in that satellite picture</td><td>Which parts of the files to send (the box you drew)</td></tr>
+    <tr><td>OpenStreetMap Nominatim</td><td>SeaBathy Desktop 1.1.7 and earlier: suggesting a name for a tide place you pick on the map. From 1.1.8 the names come from a list inside the app and nothing is sent</td><td>The point you picked</td></tr>
     <tr><td>Cloudflare public DNS (1.1.1.1)</td><td>Finding a data server's address, only when the phone's own DNS can't</td><td>The name of that data server (for example the forecast service's), nothing about you or your position</td></tr>
     <tr><td>Open-Meteo</td><td>Tides, wind, waves, swell, currents, sea temperature, place search, good-weather alerts, past conditions for a photo</td><td>The point or area (and, for a photo, its date), or the place name you search for</td></tr>
     <tr><td>PacIOOS (University of Hawaii)</td><td>The backup wind, wave and swell forecast (NOAA GFS and WaveWatch III), used only when Open-Meteo can't be reached or is at its daily limit</td><td>The area</td></tr>
@@ -89,14 +94,14 @@
     <tr><td>NSW Government map service (Department of Climate Change, Energy, the Environment and Water)</td><td>NSW seabed reef outlines, only while that layer is on</td><td>The map tile being looked at</td></tr>
     <tr><td>GMRT (Columbia University)</td><td>Free seabed depths</td><td>The area</td></tr>
     <tr><td>IMAS (University of Tasmania), AusSeabed (Amazon S3 and Geoscience Australia's data warehouse) and GitHub</td><td>High-detail Australian depths: the composite, the marine park mosaics, the surveys and the survey list</td><td>The parts of the files inside the area</td></tr>
-    <tr><td>IMAS map server (University of Tasmania), or when it fails or refuses AusSeabed (Geoscience Australia's data warehouse and its public files on Amazon S3)</td><td>The web app's high-detail Australian depths</td><td>The area, or the parts of the files inside it</td></tr>
+    <tr><td>IMAS map server (University of Tasmania), or when it fails or refuses AusSeabed (Geoscience Australia's data warehouse and its public files on Amazon S3)</td><td>High-detail Australian depths in SeaBathy Desktop and the web app</td><td>The area, or the parts of the files inside it</td></tr>
     <tr><td>NOAA NCEI (United States), Canadian Hydrographic Service, EMODnet (European Union)</td><td>High-detail depths in the USA, Canada and Europe</td><td>The area</td></tr>
     <tr><td>LINZ (New Zealand) and Digital Earth Pacific (Pacific Community), both stored with Amazon Web Services</td><td>High-detail depths in New Zealand and the Pacific islands: the file lists and the depths</td><td>The area, and which parts of the depth files to send</td></tr>
     <tr><td>IMAS (University of Tasmania), or when it fails or refuses AusSeabed (Geoscience Australia's data warehouse)</td><td>BathyPicker's depth data</td><td>Which parts of the depth files to send, or the box you drew</td></tr>
     <tr><td>AusSeabed (Geoscience Australia's data warehouse, and its public files on Amazon Web Services)</td><td>BathyPicker's original surveys</td><td>Which parts of the survey files to send (the box you drew)</td></tr>
     <tr><td>GitHub</td><td>BathyPicker's list of original surveys, and the app downloads</td><td>The request for the file</td></tr>
     <tr><td>GitHub Pages</td><td>The web app itself at app.seabathy.com, and looking for a newer version of it</td><td>The request for the app's files</td></tr>
-    <tr><td>epsg.io (MapTiler)</td><td>The web app, once for each unusual map projection in a survey file you load</td><td>That projection's number</td></tr>
+    <tr><td>epsg.io (MapTiler)</td><td>SeaBathy Desktop and the web app, once for each unusual map projection in a survey file you load</td><td>That projection's number</td></tr>
     <tr><td>unpkg.com</td><td>BathyPicker on a computer: its map library (Leaflet), when the map opens and the browser has no saved copy</td><td>The request for the files, from your browser</td></tr>
     <tr><td>micro.mamba.pm and conda-forge</td><td>BathyPicker on a computer, once, to download GDAL if you don't already have it</td><td>The request for the files</td></tr>
     <tr><td>Map links you add yourself</td><td>Whatever you added them for</td><td>Which tiles to send, under that provider's own terms</td></tr>
