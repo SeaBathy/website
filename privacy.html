@@ -46,7 +46,7 @@
 <main class="policy">
   <p class="eyebrow">Privacy policy</p>
   <h1>Your data stays yours.</h1>
-  <p>This policy covers the SeaBathy apps (SeaBathy for Android, SeaBathy Desktop, the SeaBathy web app at app.seabathy.com, BathyPicker and AT5 Chart Maker) and this website. Last updated 10 December 2026.</p>
+  <p>This policy covers the SeaBathy apps (SeaBathy for Android, SeaBathy Desktop, the SeaBathy web app at app.seabathy.com, BathyPicker and AT5 Chart Maker) and this website. Last updated 12 December 2026.</p>
 
   <div class="summary">
     <ul>
@@ -68,7 +68,7 @@
   <p>Tides and sea conditions follow the phone unless you change them. Once you have allowed location (Android asks the first time you tap the GPS button), the app keeps them up to date for where the phone is, without you opening them:</p>
   <ul>
     <li><b>Tides</b> (on, and set to "Follow me", unless you change them): when the app starts, when you come back to it and as the boat moves, if the saved tides are more than 12 hours old or 15 km away, the app sends the phone's position (rounded to about 10 m) to Open-Meteo. Near a Queensland tide gauge it also downloads that gauge's yearly predictions from Queensland Government open data, which learns only which gauge.</li>
-    <li><b>Sea conditions</b> (Spot set to "Follow the GPS" and Update automatically on, unless you change them): a few seconds after the app starts, when you come back to it and as the boat moves, if nothing is saved yet, a new forecast is out or the boat has moved more than 100 km, the app sends the phone's position (rounded to about 10 m) to Open-Meteo to find the sea, then downloads the area about 200 km round it from Open-Meteo, NOAA CoastWatch and HYCOM (and PacIOOS when Open-Meteo can't help), with the coastline from OpenFreeMap.</li>
+    <li><b>Sea conditions</b> (Spot set to "Follow the GPS" and Update automatically on, unless you change them): a few seconds after the app starts, when you come back to it and as the boat moves, if nothing is saved yet, a new forecast is out or the boat has moved more than 100 km, the app sends the phone's position (rounded to about 10 m) to Open-Meteo to find the sea, then downloads the area about 200 km round it from Open-Meteo, NOAA CoastWatch, Copernicus Marine and HYCOM (and PacIOOS when Open-Meteo can't help), with the coastline from OpenFreeMap.</li>
   </ul>
   <p>Inland, both also ask about points in rings round the phone to find the nearest sea. The app uses the GPS position when the GPS is on, or else the phone's last known position, even with the GPS button off; if the phone has none, it asks Android once for a new one. Nothing is sent before you allow location. To stop it: tap the Tide chip and choose a fixed tide place, or set tides to Off; and in Sea conditions set Spot to "Choose on the map", or Update automatically to Off. Tides and sea conditions for a place you pick send that place's position in the same way.</p>
   <p>If you turn on the good-weather alert (it is off until you do), the app sends the position of each place you set for it to Open-Meteo every few hours, in the background, to check the forecast there. Until you add places, it checks your sea conditions spot instead: the boat's last GPS position, unless you set a fixed spot. Turn the alert off and it stops.</p>
@@ -89,7 +89,7 @@
     <tr><td>Cloudflare public DNS (1.1.1.1)</td><td>Finding a data server's address, only when the phone's own DNS can't</td><td>The name of that data server (for example the forecast service's), nothing about you or your position</td></tr>
     <tr><td>Open-Meteo</td><td>Tides, wind, waves, swell, currents, sea temperature, place search, good-weather alerts, past conditions for a photo</td><td>The point or area (and, for a photo, its date), or the place name you search for</td></tr>
     <tr><td>PacIOOS (University of Hawaii)</td><td>The backup wind, wave and swell forecast (NOAA GFS and WaveWatch III), used only when Open-Meteo can't be reached or is at its daily limit</td><td>The area</td></tr>
-    <tr><td>NOAA CoastWatch, NASA, HYCOM</td><td>Satellite sea temperature, chlorophyll, sea level, salinity, water clarity, deeper temperature</td><td>The area</td></tr>
+    <tr><td>NOAA CoastWatch, NASA, Copernicus Marine, HYCOM</td><td>Satellite sea temperature, chlorophyll, sea level, salinity, water clarity, deeper temperature</td><td>The area</td></tr>
     <tr><td>Queensland Government open data (Maritime Safety Queensland)</td><td>Official tide predictions near Queensland tide gauges</td><td>Which gauge's yearly prediction file to send</td></tr>
     <tr><td>NSW Government map service (Department of Climate Change, Energy, the Environment and Water)</td><td>NSW seabed reef outlines, only while that layer is on</td><td>The map tile being looked at</td></tr>
     <tr><td>GMRT (Columbia University)</td><td>Free seabed depths</td><td>The area</td></tr>
