@@ -90,7 +90,7 @@
     ]
   }
   </script>
-  <link rel="stylesheet" href="css/site.css?v=10">
+  <link rel="stylesheet" href="css/site.css?v=20">
   <script type="module" src="js/hero.js?v=11"></script>
   <script defer src="js/site.js?v=4"></script>
 </head>
@@ -102,12 +102,13 @@
     <span>SeaBathy</span>
   </a>
   <nav class="nav-links" aria-label="Main">
+    <a href="#features">3D view</a>
+    <a href="#depths">Free depths</a>
     <a href="#apps">Apps</a>
-    <a href="#features">Features</a>
     <a href="#guide">How to</a>
     <a href="#data">Data</a>
   </nav>
-  <a class="btn btn-small btn-primary" href="#apps">Get the apps</a>
+  <a class="btn btn-small btn-primary" href="#apps">Download</a>
 </header>
 
 <main>
@@ -115,13 +116,14 @@
   <!-- Hero -->
   <section class="hero">
     <div class="hero-copy">
-      <p class="eyebrow">Free &amp; open source · Works anywhere</p>
-      <h1>See the<br>seafloor.<br><span class="accent">In 3D.</span></h1>
-      <p class="lede">Open any bathymetry you have, any GeoTIFF or MBTiles at any resolution, and fly over it in 3D. Plus offline maps, tides and charts for your plotter. No account, no subscription.</p>
+      <h1>Your seabed in 3D, set up your way.</h1>
+      <p class="lede">Open any depth survey you have, any GeoTIFF or MBTiles at any resolution, or download one free, then fly over it on Android, iPhone or your PC. Offline maps, tides and charts for your plotter too.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="#apps">Get the apps <span aria-hidden="true">→</span></a>
-        <a class="btn btn-ghost" href="https://github.com/SeaBathy">View on GitHub</a>
+        <a class="btn btn-primary" href="https://github.com/SeaBathy/seabathy-android/releases/latest">Android APK</a>
+        <a class="btn btn-ghost" href="https://app.seabathy.com">iPhone web app</a>
+        <a class="more" href="#apps">Windows and more <span aria-hidden="true">→</span></a>
       </div>
+      <p class="hero-note">Free and open source. No ads, no account, no subscription.</p>
     </div>
 
     <div class="hero-stage">
@@ -140,19 +142,118 @@
     </div>
   </section>
 
-  <!-- Numbers -->
-  <section class="stats" aria-label="At a glance">
-    <div><b>Any file</b><span>GeoTIFF &amp; MBTiles, any resolution</span></div>
-    <div><b>100×</b><span>vertical exaggeration</span></div>
-    <div><b>Offline</b><span>maps, tides &amp; conditions</span></div>
-    <div><b>$0</b><span>no account, ads or tracking</span></div>
+  <!-- No BS -->
+  <section class="nobs" aria-label="What it costs">
+    <h2>No ads. No account. No&nbsp;BS.</h2>
+    <ul>
+      <li><b>Free.</b> Every app, every feature, nothing held back.</li>
+      <li><b>Open source.</b> GPL-3.0, <a href="https://github.com/SeaBathy">code on GitHub</a>.</li>
+      <li><b>No sign-up.</b> No email, no login, no subscription.</li>
+      <li><b>No tracking.</b> Your marks and surveys stay with you.</li>
+    </ul>
+  </section>
+
+  <!-- Features -->
+  <section class="section" id="features">
+    <div class="section-head">
+      <h2>Make the 3D view yours</h2>
+      <p>Every ledge, wall and bommie, shown the way you want to read it. Change any of it while you fly.</p>
+    </div>
+
+    <div class="feature">
+      <div class="feature-media"><div class="window"><img src="img/desktop-3d-depth.webp" alt="3D view of reefs coloured by depth at 10 times vertical exaggeration" width="1440" height="900" loading="lazy"></div></div>
+      <div class="feature-copy">
+        <h3>Fly over any depth file</h3>
+        <ul class="controls">
+          <li><b>Relief stretched up to 100×</b><span>Flat ground stands up, so walls and channels show.</span></li>
+          <li><b>Contours, slope and shadows</b><span>Contour lines, slope colours, sun and shadows, depth profiles.</span></li>
+          <li><b>Anything draped on top</b><span>Satellite or your offline maps over the seabed.</span></li>
+          <li><b>Your boat in 3D</b><span>Live position with follow mode.</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="feature feature-flip">
+      <div class="feature-media"><div class="window"><img src="img/desktop-colours.webp" alt="Depth colours: palette and depth range settings" width="1440" height="900" loading="lazy"></div></div>
+      <div class="feature-copy">
+        <h3>Colour it your way</h3>
+        <p>Seven palettes, relief shading and a depth range you set. Presets for reefs, inshore, coastal and offshore get you started in one tap.</p>
+      </div>
+    </div>
+
+    <div class="feature feature-phones">
+      <div class="feature-media">
+        <div class="phone"><img src="img/android-tides.webp" alt="Tide chart with highs and lows on a phone" width="720" height="1607" loading="lazy"></div>
+        <div class="phone phone-offset"><img src="img/android-conditions.webp" alt="Ocean currents and wind on a phone" width="720" height="1607" loading="lazy"></div>
+      </div>
+      <div class="feature-copy">
+        <h3>No signal? No problem</h3>
+        <p>Save satellite maps, tides, wind, swell, currents and sea temperature before you leave the ramp. Everything you saved works with no signal.</p>
+      </div>
+    </div>
+
+    <div class="feature feature-phones">
+      <div class="feature-media">
+        <div class="phone"><img src="img/android-zones.webp" alt="A bay with no-take zones in green, reef and bank names, and boat ramps" width="720" height="1600" loading="lazy"></div>
+        <div class="phone phone-offset"><img src="img/android-zone-card.webp" alt="Tapping a no-take zone shows the park and what fishing is allowed" width="720" height="1600" loading="lazy"></div>
+      </div>
+      <div class="feature-copy">
+        <h3>See the marine park zones</h3>
+        <p>Every Australian marine park, with no-take zones in green and a buzz when the boat crosses into one. Reef, island and bank names, boat ramps, and photos on your marks that remember the tide, wind and swell. Zones are a guide: parks update their zoning and rules from time to time, so check the official zoning map and rules before you fish.</p>
+      </div>
+    </div>
+
+    <div class="feature feature-flip">
+      <div class="feature-media"><div class="window"><img src="img/desktop-route.webp" alt="Planning a route with depths along each leg" width="1440" height="900" loading="lazy"></div></div>
+      <div class="feature-copy">
+        <h3>Plan the run</h3>
+        <p>Waypoints and routes with the least surveyed depth on every leg, compared with your draft as a guide (surveys can be old or miss hazards). GPX, KML and KMZ in, GPX out, and backups that carry your marks between the phone, PC and plotter.</p>
+      </div>
+    </div>
+
+    <div class="feature">
+      <div class="feature-media">
+        <figure class="window window-square split">
+          <img src="img/at5-chart-square.webp" alt="One survey made into both plotter layers by AT5 Chart Maker: the coloured depth picture and the contour chart" width="1000" height="1000" loading="lazy">
+          <figcaption><span>Depth picture</span><span>Contour chart</span></figcaption>
+        </figure>
+      </div>
+      <div class="feature-copy">
+        <h3>From survey to sounder</h3>
+        <p>AT5 Chart Maker turns a depth survey into the two layers your Simrad, Lowrance or B&amp;G plotter shows: a shaded depth picture for the photo overlay, and contour lines as a chart. Make both or just one, and choose which depths each shows.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Free depths -->
+  <section class="section" id="depths">
+    <div class="section-head">
+      <h2>Free high-detail depths</h2>
+      <p>No survey of your own? Draw a box and download one. How sharp it is depends on who surveyed the water, and how.</p>
+    </div>
+    <div class="table-wrap">
+      <table class="depths">
+        <thead><tr><th scope="col">Where</th><th scope="col">Depths from</th><th scope="col">Detail</th><th scope="col">Licence</th></tr></thead>
+        <tbody>
+          <tr><td>Australia, all waters</td><td>IMAS bathymetry composite, with Geoscience Australia's AusBathyTopo models and AusSeabed surveys</td><td>Up to 10 m on the continental shelf, coarser in deep water; 0.2 to 7 m where an original survey exists (BathyPicker cuts it down to 0.5 m)</td><td>CC BY 4.0</td></tr>
+          <tr><td>USA coasts, Hawaii, territories, Great Lakes</td><td>NOAA NCEI coastal elevation models</td><td>About 3 m on most coasts, 10 to 16 m on older models, about 90 m in the Great Lakes</td><td>Public domain</td></tr>
+          <tr><td>Canada</td><td>Canadian Hydrographic Service NONNA-10 surveys</td><td>About 10 to 15 m, only where surveyed</td><td>Open Government Licence – Canada</td></tr>
+          <tr><td>New Zealand</td><td>LINZ coastal lidar</td><td>Down to a few metres, near shore to about 25 m deep, where flown since 2024</td><td>CC BY 4.0</td></tr>
+          <tr><td>Pacific islands</td><td>Digital Earth Pacific</td><td>10 m, reef shallows to about 10 m deep; an estimate from satellite pictures</td><td>CC BY 4.0</td></tr>
+          <tr><td>Europe, all seas</td><td>EMODnet Digital Bathymetry</td><td>About 115 m</td><td>CC BY 4.0</td></tr>
+          <tr><td>Everywhere else</td><td>GMRT, built from ship surveys</td><td>Sharp where ships have surveyed, much coarser elsewhere</td><td>CC BY 4.0</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-note">A smaller box comes sharper. Outside Australia the finer depths go over GMRT, which fills land, deeper water and unsurveyed patches. Or open your own GeoTIFF or MBTiles at whatever resolution it is.</p>
   </section>
 
   <!-- Apps -->
   <section class="section" id="apps">
     <div class="section-head">
-      <p class="eyebrow">Five apps · one toolkit</p>
-      <h2>Everything from survey <br>to sounder.</h2>
+      <h2>On every screen you've got</h2>
+      <p>Five free apps, from the survey to the sounder.</p>
     </div>
 
     <div class="apps">
@@ -208,7 +309,7 @@
         <div class="app-body">
           <p class="tag">Windows · macOS · Linux · Android</p>
           <h3>BathyPicker</h3>
-          <p>No data of your own? Draw a box anywhere in Australian waters and get a free depth GeoTIFF: 10&nbsp;m detail along the coast, and down to 0.5&nbsp;m where an original survey exists.</p>
+          <p>No data of your own? Draw a box anywhere in Australian waters and get a free depth GeoTIFF: up to 10&nbsp;m detail near the coast, coarser in deep water, and down to 0.5&nbsp;m where an original survey exists.</p>
           <div class="app-actions">
             <a class="btn btn-primary btn-small" href="https://github.com/SeaBathy/BathyPicker/releases/latest">Download</a>
             <a class="btn btn-ghost btn-small" href="https://github.com/SeaBathy/BathyPicker">Source</a>
@@ -233,85 +334,10 @@
     </div>
   </section>
 
-  <!-- Features -->
-  <section class="section" id="features">
-    <div class="section-head">
-      <p class="eyebrow">Features</p>
-      <h2>Built for reading <br>the bottom.</h2>
-    </div>
-
-    <div class="feature">
-      <div class="feature-media"><div class="window"><img src="img/desktop-3d-depth.webp" alt="3D view of reefs coloured by depth at 10 times vertical exaggeration" width="1440" height="900" loading="lazy"></div></div>
-      <div class="feature-copy">
-        <p class="tag">3D seabed</p>
-        <h3>Every ledge, wall and bommie.</h3>
-        <p>Fly over any depth file in 3D. Stretch the relief up to 100× so walls and channels stand out, add contours, and drape satellite or your offline maps over the seabed.</p>
-      </div>
-    </div>
-
-    <div class="feature feature-flip">
-      <div class="feature-media"><div class="window"><img src="img/desktop-colours.webp" alt="Depth colours: palette and depth range settings" width="1440" height="900" loading="lazy"></div></div>
-      <div class="feature-copy">
-        <p class="tag">Depth colours</p>
-        <h3>Colour it your way.</h3>
-        <p>Seven palettes, relief shading and a depth range you set. Presets for reefs, inshore, coastal and offshore get you started in one tap.</p>
-      </div>
-    </div>
-
-    <div class="feature feature-phones">
-      <div class="feature-media">
-        <div class="phone"><img src="img/android-tides.webp" alt="Tide chart with highs and lows on a phone" width="720" height="1607" loading="lazy"></div>
-        <div class="phone phone-offset"><img src="img/android-conditions.webp" alt="Ocean currents and wind on a phone" width="720" height="1607" loading="lazy"></div>
-      </div>
-      <div class="feature-copy">
-        <p class="tag">Tides · conditions · offline</p>
-        <h3>No signal? No problem.</h3>
-        <p>Save satellite maps, tides, wind, swell, currents and sea temperature before you leave the ramp. Everything you saved works with no signal.</p>
-      </div>
-    </div>
-
-    <div class="feature feature-phones">
-      <div class="feature-media">
-        <div class="phone"><img src="img/android-zones.webp" alt="A bay with no-take zones in green, reef and bank names, and boat ramps" width="720" height="1600" loading="lazy"></div>
-        <div class="phone phone-offset"><img src="img/android-zone-card.webp" alt="Tapping a no-take zone shows the park and what fishing is allowed" width="720" height="1600" loading="lazy"></div>
-      </div>
-      <div class="feature-copy">
-        <p class="tag">Zones · names · photos</p>
-        <h3>See the marine park zones.</h3>
-        <p>Every Australian marine park, with no-take zones in green and a buzz when the boat crosses into one. Reef, island and bank names, boat ramps, and photos on your marks that remember the tide, wind and swell. Zones are a guide: parks update their zoning and rules from time to time, so check the official zoning map and rules before you fish.</p>
-      </div>
-    </div>
-
-    <div class="feature feature-flip">
-      <div class="feature-media"><div class="window"><img src="img/desktop-route.webp" alt="Planning a route with depths along each leg" width="1440" height="900" loading="lazy"></div></div>
-      <div class="feature-copy">
-        <p class="tag">Plan</p>
-        <h3>Plan the run.</h3>
-        <p>Waypoints and routes with the least surveyed depth on every leg, compared with your draft as a guide (surveys can be old or miss hazards). GPX, KML and KMZ in, GPX out, and backups that carry your marks between the phone, PC and plotter.</p>
-      </div>
-    </div>
-
-    <div class="feature">
-      <div class="feature-media">
-        <figure class="window window-square split">
-          <img src="img/at5-chart-square.webp" alt="One survey made into both plotter layers by AT5 Chart Maker: the coloured depth picture and the contour chart" width="1000" height="1000" loading="lazy">
-          <figcaption><span>Depth picture</span><span>Contour chart</span></figcaption>
-        </figure>
-      </div>
-      <div class="feature-copy">
-        <p class="tag">Chartplotter</p>
-        <h3>From survey to sounder.</h3>
-        <p>AT5 Chart Maker turns a depth survey into the two layers your Simrad, Lowrance or B&amp;G plotter shows: a shaded depth picture for the photo overlay, and contour lines as a chart. Make both or just one, and choose which depths each shows.</p>
-      </div>
-    </div>
-  </section>
-
-
   <!-- Everything in it -->
   <section class="section" id="everything">
     <div class="section-head">
-      <p class="eyebrow">Everything in it</p>
-      <h2>All free, <br>nothing held back.</h2>
+      <h2>All free, nothing held back</h2>
     </div>
     <div class="all-features">
       <div><h3>Charts and depths</h3><ul>
@@ -329,9 +355,9 @@
       </ul></div>
       <div><h3>Tides and sea</h3><ul>
         <li>Tides offline for up to two years, tide-corrected depths</li>
-        <li>Wind, waves, swell and currents for 8 days, moving flow lines</li>
+        <li>Wind, waves, swell and currents for 8 days, 48 hours back, moving flow lines; wind out to 16 days</li>
         <li>Satellite sea temperature, breaks, chlorophyll, sea level, salinity, water clarity</li>
-        <li>Temperature lines, a target band to chase, eddy outlines</li>
+        <li>Temperature lines and fronts, a target band to chase, eddies and where currents meet</li>
         <li>Sun, moon and solunar times</li>
         <li>Good-weather alerts for the days you choose</li>
       </ul></div>
@@ -344,7 +370,7 @@
         <li>Night red filter, course up, true or magnetic</li>
       </ul></div>
       <div><h3>Marks and places</h3><ul>
-        <li>Waypoints with icons, colours, notes and photos</li>
+        <li>Waypoints with icons, colours, notes, photos and groups</li>
         <li>Photos saved with the tide, wind, swell and sea temperature</li>
         <li>A waypoint from a gallery photo, where it was taken</li>
         <li>Marine park zones, reef and island names, boat ramps</li>
@@ -353,13 +379,13 @@
       <div><h3>Your data</h3><ul>
         <li>GPX, KML and KMZ in, GPX out</li>
         <li>Backup and restore, daily to Google Drive or any folder</li>
-        <li>Moves between the phone and SeaBathy Desktop</li>
+        <li>Moves between the phone and SeaBathy Desktop; sync between devices through your own cloud folder</li>
         <li>No account, no ads, no tracking</li>
         <li>Open source under GPL-3.0</li>
       </ul></div>
       <div><h3>BathyPicker</h3><ul>
         <li>Draw a box anywhere in Australian waters</li>
-        <li>Get a free depth GeoTIFF: 10 m along the coast, down to 0.5 m where surveyed</li>
+        <li>Get a free depth GeoTIFF: up to 10 m near the coast, down to 0.5 m where surveyed</li>
         <li>Windows, macOS, Linux and Android</li>
       </ul></div>
       <div><h3>AT5 Chart Maker</h3><ul>
@@ -374,8 +400,7 @@
   <!-- How to -->
   <section class="section" id="guide">
     <div class="section-head">
-      <p class="eyebrow">How to</p>
-      <h2>From a box on the map <br>to your boat.</h2>
+      <h2>From a box on the map to your boat</h2>
     </div>
     <ol class="steps">
       <li>
@@ -400,8 +425,8 @@
   <!-- Data -->
   <section class="section section-data" id="data">
     <div class="section-head">
-      <p class="eyebrow">Your data · open data</p>
-      <h2>Your files, plus the <br>best public data.</h2>
+      <h2>Data and licences</h2>
+      <p>Your own files, plus the best public data, each with its credit.</p>
     </div>
     <ul class="sources">
       <li><b>Your own files</b><span>Any GeoTIFF or MBTiles, at any resolution</span></li>
@@ -428,11 +453,13 @@
 
   <!-- CTA -->
   <section class="cta">
-    <h2>Get a better look at the bottom.</h2>
+    <div class="cta-inner">
+    <h2>Get a better look at the bottom</h2>
     <p>Free for everyone. Open source under the GNU GPL-3.0: anyone may use, change and share it, and any copy or changed version must stay free and open source.</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="#apps">Get the apps <span aria-hidden="true">→</span></a>
       <a class="btn btn-ghost" href="https://github.com/SeaBathy">View on GitHub</a>
+    </div>
     </div>
   </section>
 
@@ -450,7 +477,7 @@
     <a href="https://github.com/SeaBathy/AT5-Chart-Maker">AT5 Chart Maker</a>
     <a href="/guide">How-to guide</a>
   </div>
-  <p class="footer-fine">© 2026 SeaBathy · Apps: GPL-3.0 · Site code: MIT · <a href="/privacy">Privacy policy</a> · <a href="/terms">Terms of use</a> · Not for navigation. Hero seabed and depth pictures of Australian waters: Flukes, E. (2026), Multi-resolution bathymetry composite surface for Australian waters, IMAS, <a href="https://doi.org/10.25959/Y9VF-V723">doi:10.25959/Y9VF-V723</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, resampled. Screenshots show map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (OpenFreeMap, OpenMapTiles) and Open-Meteo / Copernicus data, as credited in each. The BathyPicker screenshot contains Sentinel-2 cloudless – s2maps.eu by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2024), <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>; that picture is shared under the same licence. SeaBathy is not affiliated with IMAS, the University of Tasmania or any data provider. Simrad, Lowrance, B&amp;G and Navico are trademarks of their owners; SeaBathy is not affiliated with them.</p>
+  <p class="footer-fine">© 2026 SeaBathy · Apps: GPL-3.0 · Site code: MIT · <a href="/privacy">Privacy policy</a> · <a href="/terms">Terms of use</a> · Not for navigation. Hero seabed and depth pictures of Australian waters: Flukes, E. (2026), Multi-resolution bathymetry composite surface for Australian waters, IMAS, <a href="https://doi.org/10.25959/Y9VF-V723">doi:10.25959/Y9VF-V723</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, resampled. Screenshots show map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (OpenFreeMap, OpenMapTiles) and Open-Meteo / Copernicus data, as credited in each. The BathyPicker screenshot contains Sentinel-2 cloudless – s2maps.eu by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2024), <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>; that picture is shared under the same licence. Fonts: Bricolage Grotesque and Hanken Grotesk, SIL Open Font License 1.1. SeaBathy is not affiliated with IMAS, the University of Tasmania or any data provider. Simrad, Lowrance, B&amp;G and Navico are trademarks of their owners; SeaBathy is not affiliated with them.</p>
 </footer>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
