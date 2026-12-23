@@ -52,6 +52,7 @@
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "AUD" },
         "license": "https://www.gnu.org/licenses/gpl-3.0.html",
         "downloadUrl": "https://github.com/SeaBathy/seabathy-android/releases/latest",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.seabathy.app",
         "publisher": { "@id": "https://seabathy.com/#org" }
       },
       {
@@ -119,7 +120,8 @@
       <h1>Your seabed in 3D, set up your way.</h1>
       <p class="lede">Open any depth survey you have, any GeoTIFF or MBTiles at any resolution, or download one free, then fly over it on Android, iPhone or your PC. Offline maps, tides and charts for your plotter too.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="https://github.com/SeaBathy/seabathy-android/releases/latest">Android APK</a>
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.seabathy.app">Google Play</a>
+        <a class="btn btn-ghost" href="https://github.com/SeaBathy/seabathy-android/releases/latest">Android APK</a>
         <a class="btn btn-ghost" href="https://app.seabathy.com">iPhone web app</a>
         <a class="more" href="#apps">Windows and more <span aria-hidden="true">→</span></a>
       </div>
@@ -236,7 +238,7 @@
       <table class="depths">
         <thead><tr><th scope="col">Where</th><th scope="col">Depths from</th><th scope="col">Detail</th><th scope="col">Licence</th></tr></thead>
         <tbody>
-          <tr><td>Australia, all waters</td><td>IMAS bathymetry composite, with Geoscience Australia's AusBathyTopo models and AusSeabed surveys</td><td>Up to 10 m on the continental shelf, coarser in deep water; 0.2 to 7 m where an original survey exists (BathyPicker cuts it down to 0.5 m)</td><td>CC BY 4.0</td></tr>
+          <tr><td>Australia, all waters</td><td>IMAS bathymetry composite, with Geoscience Australia's AusBathyTopo models, AusSeabed surveys and, on Android, WA Department of Transport surveys</td><td>Up to 10 m on the continental shelf, coarser in deep water; 0.2 to 7 m where an original survey exists (BathyPicker cuts it down to 0.5 m)</td><td>CC BY 4.0</td></tr>
           <tr><td>USA coasts, Hawaii, territories, Great Lakes</td><td>NOAA NCEI coastal elevation models</td><td>About 3 m on most coasts, 10 to 16 m on older models, about 90 m in the Great Lakes</td><td>Public domain</td></tr>
           <tr><td>Canada</td><td>Canadian Hydrographic Service NONNA-10 surveys</td><td>About 10 to 15 m, only where surveyed</td><td>Open Government Licence – Canada</td></tr>
           <tr><td>New Zealand</td><td>LINZ coastal lidar</td><td>Down to a few metres, near shore to about 25 m deep, where flown since 2024</td><td>CC BY 4.0</td></tr>
@@ -266,7 +268,8 @@
           <h3>SeaBathy</h3>
           <p>The seabed in your pocket. Open any GeoTIFF or MBTiles in 2D and 3D, with offline maps, tides, sea conditions and good-weather alerts, marine park zones with a no-take warning, reef names and boat ramps, waypoint photos, man overboard, routes, an anchor alarm, backups, and buoys and beacons (beta).</p>
           <div class="app-actions">
-            <a class="btn btn-primary btn-small" href="https://github.com/SeaBathy/seabathy-android/releases/latest">Download APK</a>
+            <a class="btn btn-primary btn-small" href="https://play.google.com/store/apps/details?id=com.seabathy.app">Google Play</a>
+            <a class="btn btn-ghost btn-small" href="https://github.com/SeaBathy/seabathy-android/releases/latest">Download APK</a>
             <a class="btn btn-ghost btn-small" href="https://github.com/SeaBathy/seabathy-android">Source</a>
           </div>
         </div>
@@ -434,6 +437,7 @@
       <li><b>AusSeabed</b><span>Original high-detail surveys, via BathyPicker · CC BY 4.0</span></li>
       <li><b>GMRT</b><span>Global seabed depths · CC BY 4.0</span></li>
       <li><b>IMAS, AusSeabed</b><span>High-detail Australian depths · CC BY 4.0</span></li>
+      <li><b>WA Department of Transport</b><span>Seabed LiDAR and harbour surveys in Western Australia · CC BY 4.0</span></li>
       <li><b>NOAA NCEI</b><span>High-detail US coastal depths · public domain</span></li>
       <li><b>CHS NONNA</b><span>Canadian surveys · Open Government Licence - Canada</span></li>
       <li><b>LINZ</b><span>New Zealand coastal lidar · CC BY 4.0</span></li>
@@ -477,7 +481,7 @@
     <a href="https://github.com/SeaBathy/AT5-Chart-Maker">AT5 Chart Maker</a>
     <a href="/guide">How-to guide</a>
   </div>
-  <p class="footer-fine">© 2026 SeaBathy · Apps: GPL-3.0 · Site code: MIT · <a href="/privacy">Privacy policy</a> · <a href="/terms">Terms of use</a> · Not for navigation. Hero seabed and depth pictures of Australian waters: Flukes, E. (2026), Multi-resolution bathymetry composite surface for Australian waters, IMAS, <a href="https://doi.org/10.25959/Y9VF-V723">doi:10.25959/Y9VF-V723</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, resampled. Screenshots show map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (OpenFreeMap, OpenMapTiles) and Open-Meteo / Copernicus data, as credited in each. The BathyPicker screenshot contains Sentinel-2 cloudless – s2maps.eu by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2024), <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>; that picture is shared under the same licence. Fonts: Bricolage Grotesque and Hanken Grotesk, SIL Open Font License 1.1. SeaBathy is not affiliated with IMAS, the University of Tasmania or any data provider. Simrad, Lowrance, B&amp;G and Navico are trademarks of their owners; SeaBathy is not affiliated with them.</p>
+  <p class="footer-fine">© 2026 SeaBathy · Apps: GPL-3.0 · Site code: MIT · <a href="/privacy">Privacy policy</a> · <a href="/terms">Terms of use</a> · Not for navigation. Google Play is a trademark of Google LLC. Hero seabed and depth pictures of Australian waters: Flukes, E. (2026), Multi-resolution bathymetry composite surface for Australian waters, IMAS, <a href="https://doi.org/10.25959/Y9VF-V723">doi:10.25959/Y9VF-V723</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, resampled. Screenshots show map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (OpenFreeMap, OpenMapTiles) and Open-Meteo / Copernicus data, as credited in each. The BathyPicker screenshot contains Sentinel-2 cloudless – s2maps.eu by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2024), <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>; that picture is shared under the same licence. Fonts: Bricolage Grotesque and Hanken Grotesk, SIL Open Font License 1.1. SeaBathy is not affiliated with IMAS, the University of Tasmania or any data provider. Simrad, Lowrance, B&amp;G and Navico are trademarks of their owners; SeaBathy is not affiliated with them.</p>
 </footer>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
